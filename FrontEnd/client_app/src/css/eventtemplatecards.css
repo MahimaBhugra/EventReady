@@ -1,0 +1,18 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&family=Single+Day&family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap');
+
+.card-title{
+
+    /* font-family: "Winky Sans", sans-serif; */
+    font-family: "Comic Relief", system-ui;
+    font-weight: 700;
+    font-style: bold;
+   
+}
+
+  .template-heading{
+    font-family: "Single Day", cursive;;
+    font-size: 60px;
+    font-weight: 500;
+  font-style: normal;
+  }

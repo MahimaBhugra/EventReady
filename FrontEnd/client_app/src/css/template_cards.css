@@ -1,0 +1,67 @@
+
+   .home-cards{
+    width: 32em;
+    height: 20em;
+    margin-right: 45px;
+    border: none;
+}
+
+.card-img {
+    filter: brightness(50%);
+    /* Adjust the percentage for desired opacity */
+}
+
+.home-cards img{
+    width: 32em;
+    height: 20em;
+    margin-right: 45px;
+    /* background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center; */
+    object-fit: cover;
+    /* filter: brightness(60%); */
+}
+
+.card-name{
+    font-size: 2rem;
+    font-weight: bold;
+    color: white;
+    /* background-color: rgb(175, 108, 31); */
+    /* background: linear-gradient(to top, rgb(133, 89, 39), rgb(187, 139, 84), rgb(214, 203, 189)); */
+    /* border-radius: 10px; */
+    /* padding: 10px; */
+}
+
+.card-btn{
+    color: black;
+    font-size: 1.2em;
+    font-weight: bold;
+    background: linear-gradient(to left, rgb(96, 16, 194), rgb(138, 58, 200), rgb(235, 128, 190));
+    /* border-radius: 10px; */
+    border: none;
+}
+
+.card-btn:hover{
+    color: white;
+    background: linear-gradient(to right, rgb(96, 16, 194), rgb(138, 58, 200), rgb(235, 128, 190));
+}
+
+/* .home-cards:hover{
+    animation: rotate 0.4s;
+    animation-direction: normal;
+    opacity: 0.9;
+}
+
+@keyframes rotate {
+    0% {
+      transform: rotate(1deg);
+    }
+    100% {
+      transform: rotate(1deg);
+    }
+} */
+
+/* .row{
+    margin:30px;
+} */
+ 

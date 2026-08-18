@@ -1,0 +1,17 @@
+.form-login{
+
+    background-color: rgba(0,0,0,0.4);
+}
+.login-heading{
+    color:white;
+    font-family: 'Times New Roman';
+}
+.login-page{
+    background-image: url("/images/bg10.webp");
+ 
+    
+  background-size: cover;
+    
+}
+
+

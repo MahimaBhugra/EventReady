@@ -1,0 +1,23 @@
+/* .customNavbar{
+    background-color: rgb(240, 193, 193);
+    backdrop-filter: blur(20px);
+} */
+
+
+.loginHeading{
+    font-family: 'Times New Roman';
+}
+.nav-link , .nav-item ,.dropdown{
+
+    color:white;
+    font-size:18px;
+    font-family:"Arial"
+}
+.navbar{
+   min-width:100vw
+}
+.dropdown-item{
+    color:red;
+    font-size:1rem;
+    font-family: 'Gill Sans', 'Gill Sans MT',  'Trebuchet MS';
+}

@@ -1,0 +1,134 @@
+/* .my-carousel{
+    display:flex;
+    justify-content: center;
+ width:100vw;
+   
+}
+
+img{
+    height:85vh;
+    width:100vw;
+}
+     */
+
+     /* .my-carousel {
+        width: 100vw; 
+       
+        padding: 0;
+    }
+    
+    .carousel,
+    .carousel-inner,
+    .carousel-item,
+    .carousel-item img {
+        width: 100%;
+    }
+    
+    .carousel-item img {
+        object-fit: cover;
+        height: 80vh;
+    } */
+    .carousel-fullscreen {
+        width: 100%;
+        height: 100vh;
+        overflow: hidden;
+        position: relative;
+        margin-bottom: 10px;
+    }
+    
+    .carousel-item {
+        position: relative;
+        height: 100vh;
+        transition: transform 1.2s ease-in-out;
+    }
+    
+    .carousel-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+    }
+    
+    .carousel-bg img {
+        width: 100%;
+        height: 90%;
+        object-fit: cover;
+        filter: brightness(0.65);
+        animation: zoomIn 6s ease-in-out forwards;
+    }
+    
+    .carousel-content {
+        position: absolute;
+        top: 40%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: #fff;
+        text-align: center;
+        z-index: 10;
+        text-shadow: 0 4px 12px rgba(0, 0, 0, 0.5); /* Soft shadow for better contrast */
+    }
+    
+    .animate-title {
+        font-size: 4rem;
+        font-weight: 700;
+        letter-spacing: 2px;
+        animation: fadeInUp 1s ease-in-out;
+    }
+    
+    .animate-subtitle {
+        font-size: 1.5rem;
+        font-weight: 400;
+        margin-top: 15px;
+        color: #dcdcdc; /* Lighter shade for better contrast */
+        animation: fadeInUp 1.5s ease-in-out;
+    }
+    
+    .carousel-btn {
+        margin-top: 25px;
+        padding: 12px 30px;
+        background: rgba(255, 255, 255, 0.1);
+        border: 1px solid #fff;
+        color: #fff;
+        font-size: 1rem;
+        backdrop-filter: blur(8px);
+        border-radius: 30px;
+        transition: all 0.3s ease;
+        animation: fadeInUp 2s ease-in-out;
+    }
+    
+    .carousel-btn:hover {
+        background: #fff;
+        color: #000;
+    }
+    
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+        filter: invert(1);
+        width: 40px;
+        height: 40px;
+    }
+    
+    @keyframes zoomIn {
+        0% {
+            transform: scale(1);
+        }
+        100% {
+            transform: scale(1.07);
+        }
+    }
+    
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    
+    
+    

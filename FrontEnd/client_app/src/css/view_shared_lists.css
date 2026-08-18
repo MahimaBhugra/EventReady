@@ -1,0 +1,38 @@
+.custom-card {
+    border-radius: 1rem;
+    /* background: linear-gradient(to bottom right, #ffffff, #f0f8ff); */
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+  
+  .custom-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+  }
+  
+  .custom-card-title {
+    font-weight: 600;
+    color: #0056b3;
+  }
+  
+  .badge {
+    font-size: 0.9rem;
+    padding: 6px 10px;
+    border-radius: 10px;
+  }
+  
+  .input-section {
+    background: linear-gradient(to right,  #e0b9d1, #fff);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 25px rgba(0, 0, 0, 0.05);
+  }
+  
+  .btn-warning {
+    background-color: #ffc107;
+    border: none;
+  }
+  
+  .btn-warning:hover {
+    background-color: #e0a800;
+  }
+  

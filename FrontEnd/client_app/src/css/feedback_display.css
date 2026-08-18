@@ -1,0 +1,84 @@
+.feedback-heading{
+    font-family: "Single Day", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size:60px;
+}
+.feedback-outer-card{
+  /* background-color: rgb(230, 219, 248); */
+  /* background-color: rgb(229, 210, 247); */
+}
+
+.feedback-card{
+  /* width: 392px; */
+  /* max-width: 900px; */
+  max-width: 70em;
+ /* min-width:17em; */
+  /* height: 250px; */
+  min-height: 18em;
+  border: none;
+  margin: 45px 35px;
+  /* margin-left: 15px; */
+  /* text-align: center; */
+  /* box-shadow: 0 4px 20px rgba(0, 0, 0, .12); */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, .15);
+}
+
+.user-icon{
+ font-size: 30px;
+  /* background: linear-gradient(45deg, #ff6ec4, #7873f5); */
+  /* background: linear-gradient(to right, rgb(219, 120, 62), rgb(204, 117, 59), rgb(128, 33, 218)); */
+  background: linear-gradient(to left, rgb(96, 16, 194), rgb(138, 58, 200), rgb(235, 128, 190));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  /* display: inline-block; */
+}
+
+.card-username{
+  padding-left: 15px;
+  font-size: 30px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background: linear-gradient(to left, rgb(96, 16, 194), rgb(138, 58, 200), rgb(235, 128, 190));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  /* color: rgb(109, 47, 189); */
+}
+
+.card-review{
+  text-align: justify;
+  margin: 8px 12px;
+}
+
+.card-border{
+  width: 100%;
+  height: 5px;
+  background: linear-gradient(to left, rgb(96, 16, 194), rgb(138, 58, 200), rgb(235, 128, 190));
+  /* position: relative !important; */
+}
+
+/* .gradient-text {
+  font-size: 48px;
+  font-weight: bold;
+  background: linear-gradient(45deg, #ff6ec4, #7873f5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+} */
+
+.feedback-card:hover{
+  animation: rotate 0.4s;
+  /* transform: rotate(1deg); */
+  animation-direction: normal;
+  /* opacity: 0.9; */
+}
+
+@keyframes rotate {
+  0% {
+    transform: rotate(1deg);
+  }
+  100% {
+    transform: rotate(1deg);
+  }
+}

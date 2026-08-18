@@ -1,0 +1,38 @@
+.edit-profile-card{
+    width: 27rem;
+    height: 550px;
+    margin-top: 70px;
+   
+    background: linear-gradient(to top, rgb(41 1 69) 10%, rgb(98 25 147) 45%, rgb(205, 171, 228)) 40%;
+   
+    text-align: center;
+    border-radius: 20px;
+    border: none;
+}
+
+
+
+.edit-profile-card-img-top{
+    margin-top: 10px;
+    
+    border-radius: 50%;
+     object-fit: cover; 
+     height:200px;
+     width:200px;
+}
+ .edit-profile-card-img-top {
+    transition: transform 0.4s ease-in-out;
+  }
+  
+  .edit-profile-card-img-top:hover {
+    transform: scale(1.15);
+  }
+
+  .edit-profile-card-img-top:hover {
+    transform: scale(1.15);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  }
+.card-body{
+    margin-top: 10px;
+   
+}

@@ -1,0 +1,15 @@
+.formLogin{
+
+    border: 2px solid rgb(201, 181, 181);
+  background: transparent;
+  backdrop-filter: blur(20px);
+     border-radius: 20px;
+     box-shadow:5px 5px 20px rgba(0, 0, 0, 0.4);
+}
+
+.adminbg{
+    
+    background-image: url("/images/background_img.jpg");
+}
+
+

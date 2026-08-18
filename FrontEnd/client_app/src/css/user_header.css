@@ -1,0 +1,12 @@
+.navbar-brand{
+    color: rgb(205, 171, 228);
+}
+
+.offcanvas-header, .offcanvas-body{
+    background-color: rgb(205, 171, 228);
+}
+
+
+.offcanvas-body, .navbar-nav, .nav-item, .nav-link{
+    font-size: 18px;
+}

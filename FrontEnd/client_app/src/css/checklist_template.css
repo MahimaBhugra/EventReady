@@ -1,0 +1,295 @@
+.TempPhoto {
+    margin-top: 50px;
+  }
+  
+  /* .event-container {
+    margin-top: 20px;
+    width: 100%;
+  } */
+  .custom-container-checklist {
+   
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    margin-top: 70px;
+    width:1000px;
+    margin-left: 35px;
+background-color:white;
+    
+  }
+
+  /* .checklist-page{
+      background-color: #f9f9f9;
+  } */
+
+  .side-heading{
+    font-family: "Comic Relief", system-ui;
+    font-weight: 700;
+    font-style: bold;
+   
+ 
+  }
+  .disco{
+    margin-top: 100px;
+    margin-left: 20px;
+  }
+  
+  .item-container {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  } 
+  
+  /* Default (Desktop) */
+  .nums,
+  .items,
+  .items-link,
+  .items-img,
+  .checkboxes {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(238, 238, 183);
+    margin-right: 10px;
+    height: 45px;
+   
+  }
+  
+  .nums,
+  .checkboxes {
+    width: 45px;
+  }
+  
+  .items {
+    width: 410px;
+    padding-left: 10px;
+    justify-content: flex-start;
+  }
+  
+  .items-link {
+    width: 100px;
+    padding-left: 10px;
+  }
+  
+  .items-img {
+    
+    width: 100px;
+    padding-left: 10px;
+  }
+  
+  /* ✅ Responsive Adjustments */
+  @media (max-width: 768px) {
+    .item-container {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .items,
+    .items-link,
+    .items-img {
+      width: 90%;
+      max-width: 300px;
+      text-align: center;
+      justify-content: center;
+      padding-left: 0;
+      margin:10px;
+    }
+  
+    .nums,
+    .checkboxes {
+      width: 45px;
+      margin: 5px 0;
+    }
+  }
+  @media (max-width: 700px) {
+    .checklist-wrapper {
+      flex-direction: column !important; 
+    }
+    /* using !important to override bootstrap class */
+    .custom-container-checklist{
+      justify-content: center!important; 
+      margin:auto;
+    }
+  }
+  
+
+/* .weddingTempPhoto{
+
+    margin-top: 50px;
+   
+}
+
+.wed-container{
+  margin-top: 20px;
+    width:100%;
+    
+   
+}
+
+.item-container{
+    margin-top: 20px;
+    width:100%;
+}
+
+.nums{
+    height:45px;
+    width:45px;
+    margin-right: 10px;
+    font-weight: bold;
+background-color: rgb(238, 238, 183);
+}
+
+.items{
+    height:45px;
+    width:400px;
+    padding-left: 10px;
+    margin-right: 10px;
+background-color: rgb(238, 238, 183);
+}
+.items-link{
+    height:45px;
+    width:100px;
+    padding-left: 10px;
+    margin-right: 10px;
+background-color: rgb(238, 238, 183);
+}
+.items-img{
+    height:45px;
+    width:100px;
+    padding-left: 10px;
+    margin-right: 10px;
+background-color: rgb(238, 238, 183);
+}
+.checkboxes{
+    height:45px;
+    width:45px;
+  
+background-color: rgb(238, 238, 183);
+} */
+
+/* .checklist-grid {
+    display: grid;
+    grid-template-columns: 40px 1fr 100px 100px 50px;
+    gap: 10px;
+    row-gap: 20px;
+    width: 90%;
+    max-width: 1000px;
+  }
+  
+  .checklist-item {
+    display: contents; 
+  }
+  
+  .nums, .item-name, .item-link, .item-image, .checkbox {
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff5f8;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  }
+  
+  .item-name {
+    justify-content: flex-start;
+  }
+  
+  .item-image img {
+    max-width: 80px;
+    border-radius: 6px;
+  }
+  
+  
+  @media (max-width: 768px) {
+    .checklist-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .nums, .item-name, .item-link, .item-image, .checkbox {
+      justify-content: flex-start;
+    }
+  
+    .item-image img {
+      max-width: 100px;
+    }
+  }
+   */
+
+   /* .weddingTempPhoto {
+    margin-top: 50px;
+    text-align: center;
+  }
+  
+  .wed-container {
+    margin-top: 20px;
+    width: 100%;
+    padding: 0 15px;
+  }
+  
+  .item-container {
+    margin-top: 20px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+
+  .nums {
+    height: 45px;
+    width: 45px;
+    margin: 5px;
+    font-weight: bold;
+    background-color: rgb(238, 238, 183);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+  }
+  
+ 
+  .items {
+    height: 45px;
+    width: 200px;
+    padding-left: 10px;
+    margin: 5px;
+    background-color: rgb(238, 238, 183);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    border-radius: 8px;
+  }
+  
+  
+  .checkboxes {
+    height: 45px;
+    width: 45px;
+    margin: 5px;
+    background-color: rgb(238, 238, 183);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+  }
+  
+
+  @media (max-width: 768px) {
+    .item-container {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .items,
+    .nums,
+    .checkboxes {
+      width: 90%;
+      max-width: 300px;
+      justify-content: center;
+    }
+  
+    .items {
+      text-align: center;
+    }
+  }
+   */

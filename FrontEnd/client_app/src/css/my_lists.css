@@ -1,0 +1,36 @@
+.fancy-card {
+    border-radius: 20px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: #ffffff;
+}
+
+.fancy-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.card-header.bg-gradient {
+    background: linear-gradient(135deg, #ff7e5f, #feb47b);
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+.event-card {
+    /* color: blueviolet; */
+    background: linear-gradient(to top, #ffffff 76%, #efd7f8);
+}
+
+.viewlist-btn {
+    background-color: rgb(177, 43, 255);
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.viewlist-btn:hover {
+    background-color: rgb(139, 28, 204);
+}
+
+.bi {
+    font-size: 1.2rem;
+}

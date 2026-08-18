@@ -1,0 +1,21 @@
+.checked{
+    color: rgb(236, 182, 81);
+}
+
+.feedback-container{
+    background: url('../images/feedback_background.jpg');
+    background-position: center;
+    background-size: cover;
+    background-blend-mode: multiply;
+    margin-top: 20px;
+}
+
+.feedback-container1{
+    width: 500px;
+    height: 555px;
+    
+    border-radius: 10px;
+    box-shadow: 12px 12px 10px rgb(19, 20, 20);
+    background-color: rgb(5, 5, 5);
+    opacity: 0.8;
+}

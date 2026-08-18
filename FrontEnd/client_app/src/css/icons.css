@@ -1,0 +1,21 @@
+.icons-container{
+    display:flex;
+    justify-content: space-evenly;
+    background-color: #eee;
+   /* margin-top: 10px; */
+    /* gap: 1.5em; */
+    /* padding-top: 5 rem; 
+    padding-bottom: 5 rem;  */
+}
+.custom-span{
+    margin-right: 20px;
+}
+.icons-info{
+    background-color: #fff;
+    border:1rem solid rgba(0, 0, 0, 0.1);
+   padding:20px;
+
+    display: flex;
+    align-items: center;
+    
+} 

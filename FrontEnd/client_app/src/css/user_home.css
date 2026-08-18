@@ -1,0 +1,34 @@
+/* .custom-container{
+  background: linear-gradient(to bottom right, #f8f4ff, #e0d6ff);
+
+} */
+.text-gradient {
+    background: linear-gradient(to right, #5b2aff, #d84fe1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .user-home-select {
+    /* transition: background 0.5s ease-in-out; */
+  /* background: linear-gradient(to bottom right, #DDDDDD, #EEEEEE); */
+ background: linear-gradient(to right, #F5ECE0, #fff);
+  }
+  
+  /* .user-home-select:hover {
+    background: linear-gradient(135deg, #f1efff, #fbeeff);
+  } */
+
+  .profile-img-hover {
+    transition: transform 0.4s ease-in-out;
+  }
+  
+  .profile-img-hover:hover {
+    transform: scale(1.15);
+  }
+
+  .profile-img-hover:hover {
+    transform: scale(1.15);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  }
+  
+  

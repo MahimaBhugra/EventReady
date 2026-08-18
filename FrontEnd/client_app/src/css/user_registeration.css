@@ -1,0 +1,50 @@
+/* .registerationPhoto{
+background-image: url("/images/RegisterationBg.jpg");
+height:100%;
+
+
+} */
+
+/* .user-registration-container1{
+
+    background-color: rgb(80, 75, 75);
+    background-color:rgb(254, 255, 210);
+    background-image: url("/images/RegisterationBackground.jpg");
+} */
+
+ /* .register-page{
+    display:flex;
+    flex-direction: row;
+   
+ }
+
+ .registerationPhoto {
+   
+    margin-bottom: 0px;
+    height: 100vh;
+    width:46%;
+    background-image: url('/images/RegisterationBg.jpg');
+    background-size: cover;
+    background-position: center;
+}  */
+
+/* Background styling */
+
+.user-registration-container1{
+    background: url('../images/registration_bg.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+.user-registration-container2{
+    width: 480px;
+    height: 700px;
+    margin: 10px;
+    border-radius: 10px;
+    /* box-shadow: 12px 12px 10px rgb(31, 30, 30); */
+    background-color: rgb(18, 18, 19);
+    opacity: 0.9;
+}
+
+  
+  
